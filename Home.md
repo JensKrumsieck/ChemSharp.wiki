@@ -1,1 +1,1 @@
-Welcome to the ChemSharp wiki!
+ChemSharp is an open source library for processing chemistry related files.
