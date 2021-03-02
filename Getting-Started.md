@@ -1,3 +1,4 @@
+# ChemSharp
 ChemSharp has been designed in a modular way. First, you have to select the packages that are relevant for your project. The following are available for selection
 * **ChemSharp (Base)** - Contains an intersection of interfaces and extensions, as well as constants. Usually it is not enough to install only the base package.
 * **ChemSharp.Molecules** - Contains all the classes needed to load and save molecules from the [supported file types](https://github.com/JensKrumsieck/ChemSharp/wiki/Supported-Files), as well as some classes to create, for example, molecular formulae, molecular weights and elemental analyses. The basic types "Element, Atom, Bond, Molecule" are also included. - This package is used, for example, by [CHN Tool](https://github.com/JensKrumsieck/CHN-Tool) and [PorphyStruct](https://github.com/JensKrumsieck/PorphyStruct).
@@ -14,4 +15,4 @@ You can access the packages via NuGet:
 |`ChemSharp.UnitConversion` | [![Nuget (with prereleases)](https://img.shields.io/nuget/vpre/ChemSharp.UnitConversion)](https://www.nuget.org/packages/ChemSharp.UnitConversion/) |
 | `ChemSharp.Rendering` | [![Nuget (with prereleases)](https://img.shields.io/nuget/vpre/ChemSharp.Rendering)](https://www.nuget.org/packages/ChemSharp.Rendering/)|
 
-## [Getting Started: Molecules](https://github.com/JensKrumsieck/ChemSharp/wiki/Getting-Started---Molecules)
+### [Getting Started: Molecules](https://github.com/JensKrumsieck/ChemSharp/wiki/Getting-Started---Molecules)
