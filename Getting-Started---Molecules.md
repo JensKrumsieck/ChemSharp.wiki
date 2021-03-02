@@ -15,7 +15,7 @@ const string path = "files/benzene.mol2";
 var provider = new Mol2DataProvider(path);
 var mol = new Molecule(provider);
 ```
-You can also add Atoms and Bonds as Lists if you got the data from somewhere else.
+You can also add [Atoms and Bonds](https://github.com/JensKrumsieck/ChemSharp/wiki/Element-Atom-Bond) as Lists if you got the data from somewhere else.
 
 ```csharp
 //...or by just adding the Atoms & Bonds as Lists
