@@ -6,3 +6,5 @@ ChemSharp is an open source library for processing chemistry related files.
     * [Spectra](https://github.com/JensKrumsieck/ChemSharp/wiki/Getting-Started---Spectra)
 * [Elements/Atoms/Bonds](https://github.com/JensKrumsieck/ChemSharp/wiki/Element-Atom-Bond)
 
+Feel free to contribute to this Wiki 🥼 
+
