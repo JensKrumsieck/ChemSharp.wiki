@@ -1,0 +1,1 @@
+| [Supported Files](https://github.com/JensKrumsieck/ChemSharp/wiki/Supported-Files)
