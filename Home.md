@@ -1,1 +1,7 @@
 ChemSharp is an open source library for processing chemistry related files.
+
+### Table of contents
+* [Getting Started](https://github.com/JensKrumsieck/ChemSharp/wiki/Getting-Started)
+    * [Molecules](https://github.com/JensKrumsieck/ChemSharp/wiki/Getting-Started---Molecules)
+* [Elements/Atoms/Bonds](https://github.com/JensKrumsieck/ChemSharp/wiki/Element-Atom-Bond)
+
