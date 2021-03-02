@@ -16,3 +16,4 @@ You can access the packages via NuGet:
 | `ChemSharp.Rendering` | [![Nuget (with prereleases)](https://img.shields.io/nuget/vpre/ChemSharp.Rendering)](https://www.nuget.org/packages/ChemSharp.Rendering/)|
 
 ### [Getting Started: Molecules](https://github.com/JensKrumsieck/ChemSharp/wiki/Getting-Started---Molecules)
+### [Getting Started: Spectra](https://github.com/JensKrumsieck/ChemSharp/wiki/Getting-Started---Spectra)
