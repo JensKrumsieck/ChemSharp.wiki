@@ -2,7 +2,8 @@
 
 ## Unity Support
 
-ChemSharp does support Unity for Visualization of e.g. Molecules. You simply need to use it in a MonoBehaviour.
+ChemSharp does support the [Unity](https://unity.com) Game Engine for Visualization of e.g. Molecules. 
+You simply need to use it in a MonoBehaviour. The example shown below creates a sphere with correct size wherever a atom is located and adds a basic material.
 
 ```csharp
 using ChemSharp.Molecules;
