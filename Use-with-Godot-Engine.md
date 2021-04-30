@@ -11,7 +11,7 @@ Using the Package with Godot Engine is quite simple. You just need to add a refe
 	</ItemGroup>
 </Project>
 ```
-Here is a sample script for Godot adding scaled **Spheres** as Atoms and **Cylinders** for bonds:
+Here is a sample script for Godot adding scaled **Spheres** as Atoms and **Cylinders** for bonds. It inherits from Spatial which is the root 3D scene object
 ```csharp
 
 public class Spatial : Godot.Spatial
