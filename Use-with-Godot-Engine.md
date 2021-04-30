@@ -1,4 +1,4 @@
-The Use with Godot Engine is quite simple. You just need to add a reference to **ChemSharp.Molecules** into the Scripting Project to use the library.
+Using the Package with Godot Engine is quite simple. You just need to add a reference to **ChemSharp.Molecules** into the Scripting Project to use the library.
 ```xml
 <Project Sdk="Godot.NET.Sdk/3.3.0">
 	<PropertyGroup>
