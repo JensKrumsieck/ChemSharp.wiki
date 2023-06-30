@@ -1,5 +1,7 @@
 <img src="https://raw.githubusercontent.com/JensKrumsieck/ChemSharp/master/.github/unity.png" width="128"/>
 
+;tldr; look at this example: https://github.com/JensKrumsieck/ChemSharpUnityExample
+
 ## Unity Support
 
 ChemSharp does support the [Unity](https://unity.com) Game Engine for Visualization of e.g. Molecules. 
@@ -31,10 +33,10 @@ public class Test : MonoBehaviour
 }
 ```
 
-## ...But...!
-You need to bring in the Dependencies yourself. The easiest way to bring in NuGet Packages into Unity is to create a separate C# Project (somewhere on your pc, for example in the Assets-Folder) and reference all your needed NuGet Packages in this project. However the Project has to target the same Framework as Unity (e.g. netstandard2.0).
+## But!
+You need to bring in the Dependencies yourself. The easiest way to bring in NuGet Packages into Unity is to create a separate C# Project (somewhere on your device) and reference all your needed NuGet Packages in this project. However the Project has to target the same Framework as Unity (e.g. netstandard2.1).
 
-Add a NuGet config file into your project to download all NuGet Packages into "packages":
+Add a nuget.config file in the solutions root directory:
 ```xml
 <?xml version="1.0" encoding="utf-8"?>
 <configuration>
