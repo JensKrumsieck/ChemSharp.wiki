@@ -2,7 +2,7 @@ Using the Package with Godot Engine is quite simple. You just need to add a refe
 ```xml
 <Project Sdk="Godot.NET.Sdk/3.3.0">
 	<PropertyGroup>
-		<TargetFramework>net4.7.2</TargetFramework>
+		<TargetFramework>netstandard2.1</TargetFramework>
 	</PropertyGroup>
 	<ItemGroup>
 		<PackageReference Include="ChemSharp.Molecules">
