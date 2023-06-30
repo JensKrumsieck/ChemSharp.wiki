@@ -30,7 +30,7 @@ public class Spatial : Godot.Spatial
 	public override void _Ready()
 	{
 		cam = GetChild<Camera>(0);
-		var mol = MoleculeFactory.Create(path);
+		var mol = Molecule.FromFile(path);
 		node = new MeshInstance();
 		foreach (var a in mol.Atoms)
 		{
