@@ -15,7 +15,7 @@ public class Test : MonoBehaviour
     private string path = @"C:\molecule.cif";
     void Start()
     {
-        var mol = MoleculeFactory.Create(path);
+        var mol = Molecule.FromFile(path);
         foreach (var a in mol.Atoms)
         {
             var obj = GameObject.CreatePrimitive(PrimitiveType.Sphere);
