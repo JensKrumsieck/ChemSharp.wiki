@@ -6,7 +6,7 @@ Using the Package with Godot Engine is quite simple. You just need to add a refe
 	</PropertyGroup>
 	<ItemGroup>
 		<PackageReference Include="ChemSharp.Molecules">
-			<Version>1.0.4</Version>
+			<Version>2.0.0</Version>
 		</PackageReference>
 	</ItemGroup>
 </Project>
