@@ -25,7 +25,7 @@ public partial class MainWindow : Window
             InitializeComponent();
             DataContext = this;
             var filename = @"F:\Repositories\ChemSharp\ChemSharp.Tests\files\ptcor.mol2";
-            Molecule = MoleculeFactory.Create(filename);
+            Molecule = Molecule.FromFile(filename);
             Atoms3D = new ObservableCollection<Atom3D>(Molecule.Atoms.Select(s => new Atom3D(s)));
             Bonds3D = new ObservableCollection<Bond3D>(Molecule.Bonds.Select(s => new Bond3D(s)));
         }
