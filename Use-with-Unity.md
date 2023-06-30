@@ -74,7 +74,7 @@ A Example csproj-File can look like the following:
   </PropertyGroup>
 
   <ItemGroup>
-    <PackageReference Include="ChemSharp.Molecules" Version="1.0.4" />
+    <PackageReference Include="ChemSharp.Molecules" Version="2.0.0" />
   </ItemGroup>
 </Project>
 ```
